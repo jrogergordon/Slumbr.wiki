@@ -10,7 +10,7 @@ Tumbler Live
 
 * [MVP List](https://github.com/jrogergordon/Tumbler/wiki/MVP-List)
 * [Schema](https://github.com/jrogergordon/Tumbler/wiki/Schema)
-* Sample State
+* [Sample State](https://github.com/jrogergordon/Tumbler/wiki/Sample-State)
 * Frontend Routes and Components
 * Backend Routes
 
