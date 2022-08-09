@@ -29,6 +29,9 @@
 * ```author_id``` references ```users```
 * index on ```author_id```
 * ```belongs_to author```
+* ```has_many likes```
+
+
 
 ### ```likes```
 **************************************************************************************
