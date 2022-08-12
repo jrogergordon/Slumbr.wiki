@@ -15,12 +15,7 @@
     * `SessionForm`
 * `/users
     * `/users/:userId`
-    *
-* `/users/:userId`
-   * `UserProfile`
-* `/product/:id`
-    * `ProductShow`
-* `/checkout/cart` 
-    * `CartItems`
-* `/product/:id/review`
-    * `ReviewForm`
+* `/posts/:postId`
+    * `PostShow`
+*  `/posts/:postId/edit`
+    * `PostForm`
