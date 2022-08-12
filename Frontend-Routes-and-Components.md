@@ -13,7 +13,7 @@
    * `SessionForm`
 * `/signup`
     * `SessionForm`
-* `/users
+* `/users`
     * `/users/:userId`
 * `/posts/:postId`
     * `PostShow`
