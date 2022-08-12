@@ -8,11 +8,14 @@
       * Footer
 ### Routes (rendering in the Body)
 * `/`
-   * `Splash`
-* `/signin`
+   * `Homepage`
+* `/login`
    * `SessionForm`
 * `/signup`
     * `SessionForm`
+* `/users
+    * `/users/:userId`
+    *
 * `/users/:userId`
    * `UserProfile`
 * `/product/:id`
