@@ -1,4 +1,12 @@
-# Frontend Routes and Components
+# Frontend Routes
+
+### Components
+* Root
+   * App
+      * Header
+      * Body
+      * Footer
+### Routes (rendering in the Body)
 * `/`
    * `Splash`
 * `/signin`
