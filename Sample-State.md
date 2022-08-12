@@ -27,6 +27,7 @@
       2: {
         id: 2,
         username: "I_drink_therefore_I_Wink",
+        email: "live_laugh_love_mon221@net.net
       }
     },
     likes: {
