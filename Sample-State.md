@@ -5,17 +5,17 @@
       1: {
         id: 1,
         body: "Well ain't you precious",
-        author_id: 1,
+        authorId: 1,
       },
       2: {
         id: 2,
         body: "Tomato Tomato Potato Potato",
-        author_id: 2,
+        authorId: 2,
       },
       3: {
         id: 3,
         body: "beep boop meep moop",
-        author_id: 1,
+        authorId: 1,
       }
     },
     users: {
@@ -34,7 +34,7 @@
         1: {
            id: 1, 
            liker_id: 2,
-           post_id: 1
+           postId: 1
         }
     }
   },
