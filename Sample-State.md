@@ -1,7 +1,8 @@
-```{
-    entities: {
-                posts: {
-                           1: {
+```
+{
+  entities: {
+    posts: {
+      1: {
         id: 1,
         body: "Well ain't you precious",
         author_id: 1,
@@ -21,6 +22,7 @@
       1: {
         id: 1,
         username: "Wonderwall_is_good", 
+        email: "bad_music_taste_323@
       },
       2: {
         id: 2,
